@@ -1,11 +1,37 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# AI Expert Platform
 
-  <h1>Built with AI Studio</h2>
+A sophisticated React application with user tiers, feedback walls, and an integrated AI chat interface.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Prerequisites
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- Node.js 18+
+- NPM or Yarn
 
-</div>
+## Getting Started
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+## Configuration
+
+The application works out of the box with a Mock AI provider. To enable real Gemini responses:
+
+1. Create a `.env` file (see `.env.example`).
+2. Add your `API_KEY` for Google Gemini.
+
+## Features
+
+- **Automatic User Identity**: No login required for users, persistent via localStorage.
+- **Usage Limits**: 10 turns for new users.
+- **Feedback Gate**: Full access granted only after leaving a 400+ character review.
+- **Admin Panel Ready**: Backend structure for prompt management and knowledge base.
+- **Export**: Integration point for .docx generation.
+- **Responsive UI**: Built with Tailwind CSS and inspired by modern SaaS designs.

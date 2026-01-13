@@ -1,0 +1,5 @@
+{
+  "name": "Expert Chat SaaS with Admin Panel",
+  "description": "A full-stack React application with Gemini integration, usage limits, feedback-gated access, and a comprehensive admin dashboard.",
+  "requestFramePermissions": []
+}
